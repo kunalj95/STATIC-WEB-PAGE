@@ -4,7 +4,7 @@ A modern, fully responsive landing page developed using **HTML5** and **CSS3**. 
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project was created as part of a web development assignment to practice translating a webpage wireframe into a responsive website using HTML and CSS.
 
@@ -12,7 +12,7 @@ The landing page includes a clean and modern user interface with multiple sectio
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Responsive Navigation Bar
 - Hero Section with Call-to-Action Buttons
@@ -27,7 +27,7 @@ The landing page includes a clean and modern user interface with multiple sectio
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
@@ -39,7 +39,7 @@ The landing page includes a clean and modern user interface with multiple sectio
 
 ---
 
-## 📖 Sections Included
+##  Sections Included
 
 ### Home
 A welcoming hero section introducing the website with attractive call-to-action buttons.
@@ -62,7 +62,7 @@ Contains copyright information and social media icons.
 
 ---
 
-## 📱 Responsive Design
+##  Responsive Design
 
 The website is fully responsive and adapts to different screen sizes.
 
@@ -75,7 +75,7 @@ Media queries are used to ensure proper layout adjustments across all devices.
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -89,7 +89,7 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Kunal Joshi**
 
